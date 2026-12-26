@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Must match the name of the Worker in the Cloudflare dashboard.
+  "name": "quiet-frost-e1d7",
+  "compatibility_date": "2026-12-01",
+  // Lets a plain `wrangler deploy` build the site first.
+  "build": { "command": "npm run build" },
+  // Only the build output is published, never the repository itself.
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
