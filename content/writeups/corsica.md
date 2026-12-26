@@ -135,7 +135,7 @@ After several hours of trial and error with different payloads, I tried looking 
 ```
 
 This is why the bot was not logged in. 
-The bot is visiting localhost, not https://corsica.cfire, which means it does not set the cookie on corsica.cfire and therefore is not logged in.
+The bot is visiting localhost, not `https://corsica.cfire`, which means it does not set the cookie on corsica.cfire and therefore is not logged in.
 
 Changing the payload to use the correct domain should resolve this issue. My script is allowed to read the response because the server has a CORS misconfiguration: it lets other origins make requests with cookies and read the answer.
 

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AsciiTexture } from "@/components/ascii-texture";
 import { LegacyRedirect } from "@/components/legacy-redirect";
 import { ProjectEntry } from "@/components/project-entry";
 import { WriteupEntry } from "@/components/writeup-entry";
@@ -10,6 +11,7 @@ export default function HomePage() {
   return (
     <>
       <LegacyRedirect slugs={writeups.map(({ slug }) => slug)} />
+      <AsciiTexture />
       <section className="intro">
         <h1>{site.author}</h1>
         <p>

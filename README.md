@@ -27,4 +27,4 @@ description: "One sentence shown in lists and search results."
 ```
 
 Projects go in `content/projects/` with `title`, `description` and an optional
-`repo`. Experience, education and links are in `src/lib/site.ts`.
+`repo`, `image` (16:9, in `public/images/`) and `imageAlt`. Experience, education and links are in `src/lib/site.ts`.

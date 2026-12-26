@@ -39,6 +39,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <span>
               © {new Date().getFullYear()} {site.author}
             </span>
+            <a href={`mailto:${site.email}`}>{site.email}</a>
             <a href={site.github}>GitHub</a>
             <a href={site.linkedin}>LinkedIn</a>
             <span>Discord: {site.discord}</span>

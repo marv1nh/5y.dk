@@ -21,6 +21,9 @@ export interface Project {
   title: string;
   description: string;
   repo?: string;
+  /** Path under public/, shown at 16:9 on the portfolio page */
+  image?: string;
+  imageAlt?: string;
   body: string;
 }
 
@@ -73,6 +76,8 @@ export function getProjects(): Project[] {
     title: required("title"),
     description: required("description"),
     repo: optional("repo"),
+    image: optional("image"),
+    imageAlt: optional("imageAlt"),
     body,
   }));
 }

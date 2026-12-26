@@ -1,6 +1,8 @@
 ---
 title: "WDVisual"
 description: "A local web app for exploring wireless network data collected while wardriving, built around Kismet captures."
+image: "/images/wdvisual.webp"
+imageAlt: "WDVisual showing made-up networks and devices on a 3D map of Copenhagen"
 repo: "https://github.com/marv1nh/WDVisual"
 ---
 

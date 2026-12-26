@@ -1,5 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { ReadingProgress } from "@/components/reading-progress";
+import { Toc } from "@/components/toc";
 import { renderMarkdown } from "@/lib/markdown";
 
 interface ArticleProps {
@@ -14,6 +16,7 @@ export async function Article({ title, description, body, back, meta }: ArticleP
   const { content, headings } = await renderMarkdown(body);
   return (
     <article>
+      <ReadingProgress />
       <header className="article-header">
         <Link href={back.href}>← {back.label}</Link>
         <h1>{title}</h1>
@@ -22,18 +25,7 @@ export async function Article({ title, description, body, back, meta }: ArticleP
       </header>
       <div className="article-layout">
         <div className="prose">{content}</div>
-        {headings.length > 1 && (
-          <nav className="toc" aria-label="On this page">
-            <p>On this page</p>
-            <ul>
-              {headings.map(({ id, label, level }) => (
-                <li key={id} data-level={level}>
-                  <a href={`#${id}`}>{label}</a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-        )}
+        {headings.length > 1 && <Toc headings={headings} />}
       </div>
     </article>
   );

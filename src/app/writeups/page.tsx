@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { WriteupEntry } from "@/components/writeup-entry";
 import { WriteupFilter } from "@/components/writeup-filter";
 import { getWriteups } from "@/lib/content";
+import { AsciiTexture } from "@/components/ascii-texture";
 
 const description = "Writeups of CTF challenges I have solved, mostly web and boot2root.";
 
@@ -22,6 +23,7 @@ export default function WriteupsPage() {
   }));
   return (
     <>
+      <AsciiTexture />
       <header className="page-header">
         <h1>Writeups</h1>
         <p>{description}</p>
